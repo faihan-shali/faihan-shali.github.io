@@ -1,0 +1,65 @@
+[
+ {
+  "title": "القصاص في النفس في الشريعة الإسلامية",
+  "file": "qisas.pdf",
+  "bytes": 11333362,
+  "slug": "qisas",
+  "pages": 810,
+  "pages_bytes": 11434095,
+  "page_pattern": "pages/qisas/{page:04d}.png"
+ },
+ {
+  "title": "مدى صلاحية الشهادة في إثبات الأحكام",
+  "file": "shahada.pdf",
+  "bytes": 9235101,
+  "slug": "shahada",
+  "pages": 565,
+  "pages_bytes": 9282797,
+  "page_pattern": "pages/shahada/{page:04d}.png"
+ },
+ {
+  "title": "الإمداد بأحكام الحداد",
+  "file": "imdad.pdf",
+  "bytes": 784498,
+  "slug": "imdad",
+  "pages": 67,
+  "pages_bytes": 761126,
+  "page_pattern": "pages/imdad/{page:04d}.png"
+ },
+ {
+  "title": "الطهارة لقراءة القرآن الكريم والطواف بالبيت الحرام",
+  "file": "tahara.pdf",
+  "bytes": 1749189,
+  "slug": "tahara",
+  "pages": 180,
+  "pages_bytes": 2874645,
+  "page_pattern": "pages/tahara/{page:04d}.png"
+ },
+ {
+  "title": "إسعاف أهل العصر بما ورد في أحكام الوتر",
+  "file": "isaf.pdf",
+  "bytes": 1843117,
+  "slug": "isaf",
+  "pages": 111,
+  "pages_bytes": 1789547,
+  "page_pattern": "pages/isaf/{page:04d}.png"
+ },
+ {
+  "title": "الصوم والإفطار لأصحاب الأعذار",
+  "file": "sawm.pdf",
+  "bytes": 3154145,
+  "slug": "sawm",
+  "pages": 233,
+  "pages_bytes": 3663807,
+  "page_pattern": "pages/sawm/{page:04d}.png"
+ },
+ {
+  "title": "إتحاف الخلان بحقوق الزوجين في الإسلام",
+  "file": "ithaf.pdf",
+  "bytes": 5373328,
+  "slug": "ithaf",
+  "pages": 483,
+  "pages_bytes": 8930031,
+  "page_pattern": "pages/ithaf/{page:04d}.png"
+ }
+]
