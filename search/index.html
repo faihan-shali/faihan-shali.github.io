@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>البحث الذكي في تراث الشيخ — فضيلة الشيخ العلّامة فيحان بن شالي المطيري رحمه الله</title><meta name="description" content="بحث ذكي في فتاوى الشيخ فيحان بن شالي المطيري من كلامه نفسه، بالنص والرقم والصوت">
+<link rel="stylesheet" href="/style.css?v=10"></head><body>
+<header><img class="logo" src="/assets/logo-calligraphy.png" width="290" style="display:block;margin:0 auto;width:min(290px,72%);height:auto" alt="فضيلة الشيخ العلّامة فيحان بن شالي رحمه الله"><h1 class="sr">العلّامة فيحان بن شالي المطيري رحمه الله</h1>
+<p class="tag">أكبر موسوعة لفتاوى فضيلة الشيخ<br>العلّامة فيحان بن شالي المطيري رحمه الله</p><div class="tagsub"><span>فتاوى</span><i>•</i><span>دروس</span><i>•</i><span>مؤلفات</span></div></header>
+<nav><a href="/">الرئيسية</a><a href="/fatwa/">الفتاوى</a><a href="/search/">البحث الذكي</a><a href="/lessons/">الدروس</a><a href="/sessions/">مجالس الفتاوى</a><a href="/books/">الكتب والمؤلفات</a><a href="/legacy/">التراث العلمي</a><a href="/bio/">سيرة الشيخ</a></nav>
+<main><a class="back" href="/" onclick="if(history.length>1){history.back();return false}">→ رجوع</a><h2 class='sec'>البحث الذكي في تراث الشيخ</h2><div class='fatwa'><p style='line-height:2'>اكتب سؤالك أو كلمات منه، فتظهر لك الفتاوى ذات الصلة <b>من كلام الشيخ نفسه</b> — بنصها الأصلي ورقمها وتسجيلها الصوتي. لا يُولَّد هنا أي جواب، ولا يُنسب للشيخ إلا ما قاله.</p></div><input class='search' id='q' type='search' placeholder='مثال: ما حكم تكرار العمرة؟'><div class='filters'><select id='fc'><option value=''>كل التصنيفات</option><option value='الأطعمة واللباس'>الأطعمة واللباس</option><option value='الأيمان والنذور'>الأيمان والنذور</option><option value='البيوع والمعاملات'>البيوع والمعاملات</option><option value='الجنائز'>الجنائز</option><option value='الحج والعمرة'>الحج والعمرة</option><option value='الحدود والقضاء'>الحدود والقضاء</option><option value='الزكاة'>الزكاة</option><option value='الصلاة'>الصلاة</option><option value='الصيام'>الصيام</option><option value='الطهارة'>الطهارة</option><option value='العقيدة'>العقيدة</option><option value='الفتاوى العامة'>الفتاوى العامة</option><option value='القرآن والحديث'>القرآن والحديث</option><option value='النكاح والطلاق'>النكاح والطلاق</option></select><select id='fy'><option value=''>كل السنوات</option><option value='1427'>1427هـ</option><option value='1429'>1429هـ</option><option value='1435'>1435هـ</option><option value='1436'>1436هـ</option><option value='1437'>1437هـ</option><option value='1438'>1438هـ</option><option value='1439'>1439هـ</option></select></div><div id='cnt' style='text-align:center;color:#777;margin:8px 0'></div><div id='res'></div><script>
+let IDX=[];
+const norm=s=>(s||'').replace(/[ً-ٰٟ]/g,'').replace(/[إأآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/ؤ/g,'و').replace(/ئ/g,'ي').replace(/\s+/g,' ').trim();
+fetch('/search-index.json').then(r=>r.json()).then(d=>{IDX=d;run()});
+const qEl=document.getElementById('q'),fc=document.getElementById('fc'),fy=document.getElementById('fy'),res=document.getElementById('res'),cnt=document.getElementById('cnt');
+function escH(s){return (s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function hl(txt,words){let out=escH(txt);for(const w of words){if(w.length<2)continue;try{out=out.replace(new RegExp('('+w.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','g'),'<mark>$1</mark>')}catch(e){}}return out}
+function run(){
+  const v=qEl.value.trim(); const words=norm(v).split(' ').filter(w=>w.length>1);
+  if(!v||words.length===0){res.innerHTML='';cnt.textContent='';return}
+  const scored=[];
+  for(const e of IDX){
+    if(fc.value&&e.c!==fc.value)continue;
+    if(fy.value&&e.h.split('-')[0]!==fy.value)continue;
+    const nt=norm(e.t),nq=norm(e.q),na=norm(e.a);
+    let sc=0,all=true;
+    for(const w of words){
+      let f=false;
+      if(nt.includes(w)){sc+=5;f=true}
+      if(nq.includes(w)){sc+=3;f=true}
+      if(na.includes(w)){sc+=1;f=true}
+      if(!f)all=false;
+    }
+    if(sc>0)scored.push({e:e,sc:sc+(all?100:0)});
+  }
+  scored.sort((x,y)=>y.sc-x.sc);
+  cnt.textContent=scored.length?('وجدنا '+scored.length+' فتوى ذات صلة'+(scored.length>25?' — تُعرض أول 25':'')):'لا توجد فتاوى مطابقة — جرّب كلمات أخرى';
+  res.innerHTML=scored.slice(0,25).map(function(o){const e=o.e;
+    let src=e.a||e.q||''; const ns=norm(src); let pos=-1;
+    for(const w of words){const p=ns.indexOf(w); if(p>=0){pos=p;break}}
+    if(pos<0)pos=0;
+    const ex=(pos>90?'…':'')+src.slice(Math.max(0,pos-90),pos+170)+'…';
+    return '<div class="fatwa"><a class="t" href="'+e.u+'">'+escH(e.t)+'</a><div class="meta">رقم الفتوى '+e.n+' • '+escH(e.c)+' • مجلس '+escH(e.h)+' هـ</div><p class="ex">'+hl(ex,words)+'</p><audio controls preload="none" src="'+e.au+'"></audio></div>'
+  }).join('');
+}
+qEl.addEventListener('input',run);fc.addEventListener('change',run);fy.addEventListener('change',run);
+</script></main>
+<footer>منصة الشيخ فيحان بن شالي المطيري رحمه الله<br>فتاوى ودروس ومؤلفات — تُنشر تدريجيًا بعد الفرز والمراجعة</footer>
+</body></html>

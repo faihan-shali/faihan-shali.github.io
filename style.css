@@ -20,6 +20,11 @@ nav::after{content:"";flex:0 0 12px}
 .bio-sec{margin-bottom:8px}.bio-sec h3{color:var(--green);font-size:17px;margin:18px 0 6px;border-right:4px solid var(--gold2);padding-right:10px}
 .book-desc{font-size:13.5px;color:#6b6f66;line-height:1.9}
 .search-label{text-align:center;color:var(--green);font-weight:700;font-size:17px;margin:22px 0 4px}
+.filters{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+.filters select{padding:11px 16px;border-radius:999px;border:1.5px solid #e7dcba;background:#fff;font-family:inherit;font-size:14.5px;color:var(--ink)}
+mark{background:#ffe9a8;padding:0 2px;border-radius:3px}
+.ex{line-height:2;color:#454a44}
+.smart-link{display:block;text-align:center;margin:10px auto 2px;color:var(--green);font-weight:700;text-decoration:none;font-size:15.5px}
 h2.sec{color:var(--green);font-size:21px;border-right:4px solid var(--gold2);padding-right:10px;margin:34px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .card{background:#fff;border:1px solid #eee5cb;border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);display:block;box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .15s ease}
