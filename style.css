@@ -1,6 +1,6 @@
 
 :root{--green:#14532d;--green2:#1b6a3a;--gold:#b8860b;--gold2:#d4a017;--bg:#faf7ef;--ink:#222}
-*{box-sizing:border-box}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);direction:rtl}
+*{box-sizing:border-box}img{max-width:100%;height:auto}body{margin:0;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);direction:rtl}
 header{background:linear-gradient(180deg,#0d3520,#14532d);color:#fff;text-align:center;padding:22px 12px 14px}
 header img.logo{display:block;margin:0 auto;max-width:290px;width:72%;height:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
