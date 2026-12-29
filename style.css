@@ -3,12 +3,12 @@
 @font-face{font-family:'IBM Plex Sans Arabic';src:url('/assets/fonts/IBMPlexSansArabic-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 :root{--green:#14532d;--green2:#1b6a3a;--gold:#b8860b;--gold2:#d4a017;--bg:#faf7ef;--ink:#26302a;--shadow:0 2px 12px rgba(20,60,35,.08);--shadow2:0 8px 22px rgba(20,60,35,.14)}
 *{box-sizing:border-box}img{max-width:100%;height:auto}body{margin:0;font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);direction:rtl}
-header{background:radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:26px 12px 18px}
-header img.logo{display:block;margin:0 auto;max-width:290px;width:72%;height:auto}
+header{background:radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:24px 12px 20px}
+header img.logo{display:block;margin:0 auto 4px;max-width:240px;width:64%;height:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-header p.tag{margin:10px auto 0;max-width:640px;font-size:15px;color:#f0e6c8;line-height:1.9}
-.tagsub{margin-top:9px;color:var(--gold2);font-size:13.5px}
-.tagsub i{margin:0 9px;font-style:normal;opacity:.65}
+header p.tag{margin:12px auto 0;max-width:640px;font-size:16px;color:#f0e6c8;line-height:2.05}
+.tagsub{margin-top:11px;color:var(--gold2);font-size:14px;letter-spacing:.2px}
+.tagsub i{margin:0 12px;font-style:normal;opacity:.65}
 nav{background:#0b2c1a;padding:10px 6px;position:sticky;top:0;z-index:9;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px}
 nav::-webkit-scrollbar{display:none}
 nav a{color:#f3eeda;text-decoration:none;padding:7px 14px;font-size:14.5px;white-space:nowrap;flex:0 0 auto;border-radius:999px;background:rgba(255,255,255,.07)}
