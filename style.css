@@ -13,14 +13,20 @@ nav{background:#0b2c1a;padding:10px 6px;position:sticky;top:0;z-index:9;display:
 nav::-webkit-scrollbar{display:none}
 nav a{color:#f3eeda;text-decoration:none;padding:7px 14px;font-size:14.5px;white-space:nowrap;flex:0 0 auto;border-radius:999px;background:rgba(255,255,255,.07)}
 nav a:hover{background:rgba(212,160,23,.28);color:#fff}
-main{max-width:920px;margin:0 auto;padding:20px 14px 44px}
-h2.sec{color:var(--green);font-size:21px;border-right:4px solid var(--gold2);padding-right:10px;margin:26px 0 14px}
+main{max-width:920px;margin:0 auto;padding:28px 14px 56px}
+nav::after{content:"";flex:0 0 12px}
+.doc{margin-top:14px;background:#f7f3e6;border:1px dashed #d9c98a;border-radius:10px;padding:10px 14px;font-size:13.5px;color:#5c5644;line-height:2}
+.doc a{color:var(--green);font-weight:700;text-decoration:none}
+.bio-sec{margin-bottom:8px}.bio-sec h3{color:var(--green);font-size:17px;margin:18px 0 6px;border-right:4px solid var(--gold2);padding-right:10px}
+.book-desc{font-size:13.5px;color:#6b6f66;line-height:1.9}
+.search-label{text-align:center;color:var(--green);font-weight:700;font-size:17px;margin:22px 0 4px}
+h2.sec{color:var(--green);font-size:21px;border-right:4px solid var(--gold2);padding-right:10px;margin:34px 0 16px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
 .card{background:#fff;border:1px solid #eee5cb;border-radius:16px;padding:16px;text-decoration:none;color:var(--ink);display:block;box-shadow:var(--shadow);transition:transform .15s ease,box-shadow .15s ease}
 .card:hover{transform:translateY(-2px);box-shadow:var(--shadow2);border-color:var(--gold2)}
 .card b{color:var(--green);font-size:16.5px;display:block}
 .card span{display:inline-block;background:#f5edd8;color:#8a6508;border-radius:999px;padding:2px 11px;font-size:12px;margin-top:9px}
-.fatwa{background:#fff;border:1px solid #eee5cb;border-radius:14px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
+.fatwa{background:#fff;border:1px solid #eee5cb;border-radius:14px;padding:16px;margin:16px 0;box-shadow:var(--shadow)}
 .fatwa a.t{color:var(--green);font-weight:bold;font-size:16.5px;text-decoration:none;line-height:1.8}
 .fatwa a.t:hover{color:var(--gold)}
 .fatwa .meta{color:#98a29b;font-size:12.5px;margin-top:6px}
@@ -28,7 +34,7 @@ h2.sec{color:var(--green);font-size:21px;border-right:4px solid var(--gold2);pad
 .a{color:#8a6508;line-height:2;font-size:16.5px}
 audio{width:100%;margin:12px 0}
 .dl{display:inline-block;background:var(--green);color:#fff;padding:9px 22px;border-radius:999px;text-decoration:none;font-size:14px;box-shadow:var(--shadow)}
-.search{width:100%;padding:14px 20px;border:1.5px solid #e7dcba;border-radius:999px;font-size:16px;background:#fff;box-shadow:var(--shadow);font-family:inherit;outline:none}
+.search{width:100%;max-width:680px;display:block;margin:10px auto;padding:16px 22px;border:2px solid var(--gold2);border-radius:999px;font-size:16.5px;background:#fff;box-shadow:var(--shadow2);font-family:inherit;outline:none}
 .search:focus{border-color:var(--gold2)}
 .pager{text-align:center;margin:20px 0}.pager a{margin:0 6px;color:var(--green);font-weight:bold;text-decoration:none}
 .book img{width:100%;border-radius:12px}
