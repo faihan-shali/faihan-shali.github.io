@@ -6,7 +6,9 @@
 header{background:radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:26px 12px 18px}
 header img.logo{display:block;margin:0 auto;max-width:290px;width:72%;height:auto}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-header p{margin:10px auto 0;max-width:720px;font-size:14px;color:#e8e2cf;line-height:1.8}
+header p.tag{margin:10px auto 0;max-width:640px;font-size:15px;color:#f0e6c8;line-height:1.9}
+.tagsub{margin-top:9px;color:var(--gold2);font-size:13.5px}
+.tagsub i{margin:0 9px;font-style:normal;opacity:.65}
 nav{background:#0b2c1a;padding:10px 6px;position:sticky;top:0;z-index:9;display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px}
 nav::-webkit-scrollbar{display:none}
 nav a{color:#f3eeda;text-decoration:none;padding:7px 14px;font-size:14.5px;white-space:nowrap;flex:0 0 auto;border-radius:999px;background:rgba(255,255,255,.07)}
