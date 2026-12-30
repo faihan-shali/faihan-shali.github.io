@@ -3,8 +3,10 @@
 @font-face{font-family:'IBM Plex Sans Arabic';src:url('/assets/fonts/IBMPlexSansArabic-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 :root{--green:#14532d;--green2:#1b6a3a;--gold:#b8860b;--gold2:#d4a017;--bg:#faf7ef;--ink:#26302a;--shadow:0 2px 12px rgba(20,60,35,.08);--shadow2:0 8px 22px rgba(20,60,35,.14)}
 *{box-sizing:border-box}img{max-width:100%;height:auto}body{margin:0;font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);direction:rtl}
-header{position:relative;background:radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:58px 12px 20px}
-header img.logo{position:absolute;top:8px;right:10px;width:76px;max-width:76px;height:auto;display:block;margin:0}
+header{position:relative;background:radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:24px 12px 20px}
+header img.logo{display:block;margin:0 auto;width:min(315px,66%);height:auto}
+header img.tagimg{display:block;margin:10px auto 0;width:min(470px,88%);height:auto}
+header img.medal{position:absolute;top:10px;right:12px;width:72px;max-width:72px;height:auto;display:block}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 header p.tag{margin:12px auto 0;max-width:640px;font-size:16px;color:#f0e6c8;line-height:2.05}
 .tagsub{margin-top:11px;color:var(--gold2);font-size:14px;letter-spacing:.2px}
