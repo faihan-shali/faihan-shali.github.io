@@ -27,6 +27,13 @@ mark{background:#ffe9a8;padding:0 2px;border-radius:3px}
 .pager a{background:#fff;border:1px solid #e7dcba;color:var(--ink);border-radius:999px;padding:7px 14px;text-decoration:none;font-size:14px;box-shadow:var(--shadow)}
 .pager a.on{background:var(--green);color:#fff;border-color:var(--green);font-weight:700}
 .pager .dots{padding:7px 4px;color:#9a8f6d}
+.reader-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0}
+.reader-nav button{background:var(--green);color:#fff;border:none;border-radius:999px;padding:11px 22px;font-family:inherit;font-size:15.5px;font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
+.reader-nav button:disabled{background:#cfd4cc;cursor:default;box-shadow:none}
+.reader-nav .pg-ind{font-weight:700;color:var(--green);font-size:15px;white-space:nowrap}
+.reader-jump{display:flex;gap:8px;justify-content:center;align-items:center;margin:6px 0 16px;font-size:14.5px}
+.reader-jump input{width:74px;padding:8px 10px;border-radius:999px;border:1.5px solid #e7dcba;font-family:inherit;font-size:14.5px;text-align:center}
+.reader-jump button{background:#fff;border:1px solid #e7dcba;color:var(--ink);border-radius:999px;padding:8px 16px;font-family:inherit;font-size:14px;cursor:pointer}
 .more-wrap{text-align:center;margin:14px 0 4px}
 .ex{line-height:2;color:#454a44}
 .smart-link{display:block;text-align:center;margin:10px auto 2px;color:var(--green);font-weight:700;text-decoration:none;font-size:15.5px}
