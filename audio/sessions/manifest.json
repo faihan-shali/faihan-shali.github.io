@@ -28,6 +28,13 @@
   "size_bytes": 2247428
  },
  {
+  "session": "01-06-1437",
+  "file": "01-06-1437.mp3",
+  "drive_id": "1S5LHEjRgTcAwzGTnwJf1rZcsr2LF-Sgb",
+  "duration_s": 412.5,
+  "size_bytes": 1650477
+ },
+ {
   "session": "01-07-1435",
   "file": "01-07-1435.mp3",
   "drive_id": "1nIzLy_eV64tsWv2zDtq0ppDhvT3oqmLu",
@@ -145,6 +152,13 @@
   "drive_id": "1_OJOWiXBDnxGlcFEmMADsCbTheyz8My5",
   "duration_s": 1114.0,
   "size_bytes": 4456568
+ },
+ {
+  "session": "03-06-1437",
+  "file": "03-06-1437.mp3",
+  "drive_id": "1rQW23gJhBEsV8pvgzC0FZNTjAnT2XTF8",
+  "duration_s": 518.2,
+  "size_bytes": 2073243
  },
  {
   "session": "03-07-1436",
@@ -315,6 +329,13 @@
   "size_bytes": 2350872
  },
  {
+  "session": "06-06-1437",
+  "file": "06-06-1437.mp3",
+  "drive_id": "1SnYpqFcThRlMYcAdjBSQa1vGYhKonoWs",
+  "duration_s": 374.4,
+  "size_bytes": 1497945
+ },
+ {
   "session": "06-07-1435",
   "file": "06-07-1435.mp3",
   "drive_id": "1ZsNdYcBvmMfqtCHUJga_qhjFor1DsAqB",
@@ -399,6 +420,13 @@
   "size_bytes": 4142454
  },
  {
+  "session": "07-06-1437",
+  "file": "07-06-1437.mp3",
+  "drive_id": "1CmzQ5RJ0SWwed0CYclt9K2-uGqzenx1F",
+  "duration_s": 807.2,
+  "size_bytes": 3229341
+ },
+ {
   "session": "07-07-1436",
   "file": "07-07-1436.mp3",
   "drive_id": "1WHYHkuVkhAi3CMmPMsKeuhZtzYQhTucB",
@@ -439,6 +467,13 @@
   "drive_id": "1pfKbLtZ8-KFXFcE2S5-b-0fKhQ8ZZGTO",
   "duration_s": 706.6,
   "size_bytes": 2826928
+ },
+ {
+  "session": "08-06-1437",
+  "file": "08-06-1437.mp3",
+  "drive_id": "17V-PwTU5Jv_jpkMp37xKfYG3lyTGkStI",
+  "duration_s": 99.2,
+  "size_bytes": 397227
  },
  {
   "session": "08-07-1435",
@@ -565,6 +600,13 @@
   "drive_id": "1-U83LpRuSDbH3jaBnNE09J1F04K0WrzX",
   "duration_s": 480.8,
   "size_bytes": 1923405
+ },
+ {
+  "session": "10-06-1437",
+  "file": "10-06-1437.mp3",
+  "drive_id": "1EJIiJC-KwmuDLkkg_ouAPZp5WIX_4T66",
+  "duration_s": 470.3,
+  "size_bytes": 1881400
  },
  {
   "session": "10-07-1436",
@@ -742,6 +784,13 @@
   "size_bytes": 2837795
  },
  {
+  "session": "13-06-1437",
+  "file": "13-06-1437.mp3",
+  "drive_id": "1C4FGDgooKquXKUYczsr6dpLWQfQNmY0S",
+  "duration_s": 134.6,
+  "size_bytes": 538915
+ },
+ {
   "session": "13-07-1435",
   "file": "13-07-1435.mp3",
   "drive_id": "18MPvpPxrddJ1cN52h9frtntoty6wGgfp",
@@ -810,6 +859,13 @@
   "drive_id": "12TCnL2M0F1rvB6D5QCVyb8tBWqM9cw-B",
   "duration_s": 971.7,
   "size_bytes": 3887290
+ },
+ {
+  "session": "14-06-1437",
+  "file": "14-06-1437.mp3",
+  "drive_id": "1FEiAW_TVJHeW42mxhBovU8ZynxT7OPi-",
+  "duration_s": 1050.0,
+  "size_bytes": 4200551
  },
  {
   "session": "14-08-1435",
@@ -1750,6 +1806,13 @@
   "size_bytes": 2754412
  },
  {
+  "session": "28-05-1437",
+  "file": "28-05-1437.mp3",
+  "drive_id": "107D-0UbztTCqfphQlk-pI8Ei13uNEByx",
+  "duration_s": 282.2,
+  "size_bytes": 1129073
+ },
+ {
   "session": "28-06-1435",
   "file": "28-06-1435.mp3",
   "drive_id": "1sQ-zu7htOCipcrGvm8lsKvNqC-OqS-2E",
@@ -1797,6 +1860,13 @@
   "drive_id": "1DTOBF7iNXppGUbvxYb3aWGasR_43RBAT",
   "duration_s": 965.7,
   "size_bytes": 3863258
+ },
+ {
+  "session": "29-05-1437",
+  "file": "29-05-1437.mp3",
+  "drive_id": "1lmYQWHUIZiv3xz1LQ33Ehv4ZOMb5075D",
+  "duration_s": 386.0,
+  "size_bytes": 1544316
  },
  {
   "session": "29-07-1435",
