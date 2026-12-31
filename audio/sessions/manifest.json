@@ -637,6 +637,13 @@
   "size_bytes": 2761099
  },
  {
+  "session": "09-09-1437",
+  "file": "09-09-1437.mp3",
+  "drive_id": "1Bf2KI-jLxXeV-OHFo9yqlYfsBn5oKcSH",
+  "duration_s": 134.7,
+  "size_bytes": 539333
+ },
+ {
   "session": "09-11-1435",
   "file": "09-11-1435.mp3",
   "drive_id": "1sxid9vAM17YLCiycEQJN7ZaqG2KLhmYP",
@@ -707,6 +714,13 @@
   "size_bytes": 2105008
  },
  {
+  "session": "10-09-1437",
+  "file": "10-09-1437.mp3",
+  "drive_id": "1GhswPrwFjTq5tOjPv8q8lddsH7NnWACX",
+  "duration_s": 455.2,
+  "size_bytes": 1821005
+ },
+ {
   "session": "11-02-1436",
   "file": "11-02-1436.mp3",
   "drive_id": "11g9ow9pRy_sCwuQn3O-Tz0a9c6hZ_45j",
@@ -761,6 +775,13 @@
   "drive_id": "1hCTM-jWWXEX5g2mfF8IaRMkpoBsm9NJi",
   "duration_s": 448.8,
   "size_bytes": 1795718
+ },
+ {
+  "session": "11-09-1437",
+  "file": "11-09-1437.mp3",
+  "drive_id": "1QNOyo9LdQoJO7SzVdRpBOM96PWMh5LM2",
+  "duration_s": 469.6,
+  "size_bytes": 1878788
  },
  {
   "session": "12-01-1436",
@@ -917,6 +938,13 @@
   "size_bytes": 2207303
  },
  {
+  "session": "13-09-1437",
+  "file": "13-09-1437.mp3",
+  "drive_id": "1oNUhct5P4lVxQ861_c3-2kH4l89mTYJf",
+  "duration_s": 1160.5,
+  "size_bytes": 4642438
+ },
+ {
   "session": "13-11-1435",
   "file": "13-11-1435.mp3",
   "drive_id": "1PYAm1gmAmA0_cs3ZFbCfJIoWPNktgvW8",
@@ -1001,6 +1029,13 @@
   "size_bytes": 856877
  },
  {
+  "session": "14-09-1437",
+  "file": "14-09-1437.mp3",
+  "drive_id": "1B8Nh93olGpYzYwwsJdkkgCpXBmLL3bda",
+  "duration_s": 1002.9,
+  "size_bytes": 4011947
+ },
+ {
   "session": "14-11-1435",
   "file": "14-11-1435.mp3",
   "drive_id": "1GHTXLKMEgheDHOYLe2wB7gb-oNdrl7ID",
@@ -1048,6 +1083,13 @@
   "drive_id": "1Py51ttrG1Prro2EH9zs6HSSEjhPPUJeb",
   "duration_s": 334.9,
   "size_bytes": 1340038
+ },
+ {
+  "session": "15-09-1437",
+  "file": "15-09-1437.mp3",
+  "drive_id": "1AqLrACSla8ontY8Mqjg7uqnfykgkqQq4",
+  "duration_s": 646.3,
+  "size_bytes": 2585452
  },
  {
   "session": "15-10-1435",
@@ -1223,6 +1265,13 @@
   "drive_id": "1Gs0xWS3nn_5LZY13Ot1VNkdV8hbBN6oY",
   "duration_s": 402.6,
   "size_bytes": 1610876
+ },
+ {
+  "session": "17-09-1437",
+  "file": "17-09-1437.mp3",
+  "drive_id": "1e3LSVqXLxitcu7lMnc4jykVgdddupSnF",
+  "duration_s": 251.0,
+  "size_bytes": 1004417
  },
  {
   "session": "17-10-1435",
