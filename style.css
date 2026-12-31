@@ -1,16 +1,25 @@
 
 @font-face{font-family:'IBM Plex Sans Arabic';src:url('/assets/fonts/IBMPlexSansArabic-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
 @font-face{font-family:'IBM Plex Sans Arabic';src:url('/assets/fonts/IBMPlexSansArabic-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:'Naskh';src:url('/assets/fonts/NotoNaskhArabic-Regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:'Naskh';src:url('/assets/fonts/NotoNaskhArabic-Bold.ttf') format('truetype');font-weight:700;font-display:swap}
 :root{--green:#14532d;--green2:#1b6a3a;--gold:#b8860b;--gold2:#d4a017;--bg:#faf7ef;--ink:#26302a;--shadow:0 2px 12px rgba(20,60,35,.08);--shadow2:0 8px 22px rgba(20,60,35,.14)}
 *{box-sizing:border-box}img{max-width:100%;height:auto}body{margin:0;font-family:'IBM Plex Sans Arabic','Segoe UI',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);direction:rtl}
-header{position:relative;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Cpath d='M18 3 L33 18 L18 33 L3 18 Z' fill='none' stroke='%23d4a017' stroke-opacity='0.08'/%3E%3C/svg%3E"),radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:26px 12px 42px;overflow:hidden}
-header img.logo{display:block;margin:0 auto;width:min(300px,64%);height:auto;position:relative;z-index:2}
+header{position:relative;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36'%3E%3Cpath d='M18 3 L33 18 L18 33 L3 18 Z' fill='none' stroke='%23d4a017' stroke-opacity='0.08'/%3E%3C/svg%3E"),radial-gradient(120% 150% at 50% 0%,#17603a 0%,#0d3520 62%);color:#fff;text-align:center;padding:18px 12px 44px;overflow:hidden}
+header img.logo{display:block;margin:0 auto;width:min(248px,57%);height:auto;position:relative;z-index:2}
 header img.tagimg{display:block;margin:6px auto 0;width:min(300px,68%);height:auto;position:relative;z-index:2}
 header img.medal{position:absolute;top:10px;right:12px;width:60px;max-width:60px;height:auto;display:block;z-index:3}
 .arch{position:absolute;top:4px;left:50%;transform:translateX(-50%);width:min(460px,94%);height:auto;opacity:.5;pointer-events:none;z-index:1}
-.silh{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(780px,100%);height:auto;opacity:.18;pointer-events:none;z-index:1}
-.iconbar{position:relative;z-index:6;max-width:920px;margin:-18px auto 0;padding:0 14px}
-.iconbar .bar{display:flex;background:rgba(7,34,19,.94);border:1.2px solid rgba(212,160,23,.8);border-radius:14px;box-shadow:var(--shadow2);overflow:hidden}
+.silh{position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(780px,100%);height:52px;opacity:.18;pointer-events:none;z-index:1}
+.iconbar{position:relative;z-index:6;margin:0;padding:0}
+.iconbar .bar{display:flex;background:rgba(7,34,19,.94);border:1.2px solid rgba(212,160,23,.8);border-left:none;border-right:none;border-radius:0;box-shadow:var(--shadow2);overflow:hidden}
+.tagline1{text-align:center;color:#0d3520;font-family:'Naskh',serif;font-weight:700;font-size:19px;line-height:1.9;padding:14px 10px 0}
+.tagline1 .dm{color:#b8860b;font-size:12px;padding:0 6px}
+.tagline1 .off{color:#a67c14}
+body.inner header{padding:12px 12px 34px}
+body.inner header img.logo{width:min(158px,42%)}
+body.inner .medal{width:46px;max-width:46px}
+body.inner .tagline1{font-size:16px;padding-top:10px}
 .iconbar a{flex:1;text-align:center;color:#f3eeda;text-decoration:none;font-size:10px;line-height:1.35;padding:5px 1px 5px}
 .iconbar a svg{width:16px;height:16px;display:block;margin:0 auto 2px;fill:none;stroke:#dcbc55;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .iconbar a:hover{background:rgba(212,160,23,.18)}
