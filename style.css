@@ -16,6 +16,7 @@ header img.medal{position:absolute;top:10px;right:12px;width:60px;max-width:60px
 .tagline1{text-align:center;color:#0d3520;font-family:'Naskh',serif;font-weight:700;font-size:19px;line-height:1.55;padding:14px 10px 0}
 .tagline1 .dm{color:#b8860b;font-size:12px;padding:0 6px}
 .tagline1 .off{color:#a67c14}
+main p a{color:#a67c14;font-weight:700;text-decoration:none;border-bottom:2px dotted #a67c14}
 body.inner header{padding:20px 12px 20px}
 body.inner header img.logo{width:min(158px,42%)}
 body.inner .medal{width:46px;max-width:46px}
